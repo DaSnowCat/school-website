@@ -1,0 +1,70 @@
+
+            body {
+                background-color: rgb(223, 162, 246);
+                background-image:url("Light Purple Background Image.jpg");
+
+                border-style: groove;
+                border-width: 50px;
+                border-color: rgb(225, 150, 255);
+                border-radius: 10px;
+                font-family: cursive;
+              
+                img {
+                    border-radius: 20%;
+                    align-items: center;
+                    padding: 40px;
+  
+                  }
+            }
+            h1   {color: rgb(44, 8, 71);text-align: center; font-size: 700%;  }
+            h2   {color: rgb(44, 8, 71);text-align: center; font-size: 400%;}
+            h3 { color:rgb(56, 9, 79); text-align: left; font-size: 30px; padding: 10px;}
+            
+            h4   {color: rgb(44, 8, 71);text-align: center}
+            
+            p    {color: rgb(54, 7, 69); font-size:150%; padding: 20px;}
+            li {font-size: 150%; padding: 20px}
+
+            div {
+              width: 200px;
+              height: 100px;
+              border-color: chocolate;
+              border-radius: 0%;
+              transition: width 2s;
+              
+              
+            }
+            div:hover {
+              width: 400px;
+              font-size: 35px;
+              transition-timing-function: linear;
+              
+              
+            }
+li {
+  width: 200px;
+              height: 100px;
+              
+              transition: width 2s
+}
+            li:hover {
+              width: 400px;
+              font-size: 35px;
+              transition-timing-function: linear;
+              transition: width 2s
+              
+              
+            }
+
+            #div1 {transition-timing-function: ease; background-color:rgba(136, 247, 173, 0.858)}
+            #div2 {transition-timing-function: ease; background-color:rgb(220, 157, 243)}
+#div3 {transition-timing-function: ease; background-color: rgb(241, 231, 144);}
+#div4 {transition-timing-function: ease; background-color: rgb(139, 230, 233);}
+#div5 {transition-timing-function: ease; background-color: rgb(247, 191, 152);}
+
+
+
+              
+            
+            
+        
